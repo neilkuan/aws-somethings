@@ -1629,5 +1629,18 @@
     "arn:aws:iam::aws:policy/AmazonSageMakerAIDataPreparationAccess",
     "arn:aws:iam::aws:policy/AmazonSageMakerAIKnowledgeBaseEvaluationAccess",
     "arn:aws:iam::aws:policy/AmazonSageMakerAIPromptOptimizationAccess",
-    "arn:aws:iam::aws:policy/AmazonSageMakerAIUnifiedEvaluationAccess"
+    "arn:aws:iam::aws:policy/AmazonSageMakerAIUnifiedEvaluationAccess",
+    "arn:aws:iam::aws:policy/service-role/AWSBackupServiceRolePolicyForBackupAppliance",
+    "arn:aws:iam::aws:policy/AmazonSageMakerAICoreAccess",
+    "arn:aws:iam::aws:policy/AmazonSageMakerAIModelMonitoringAccess",
+    "arn:aws:iam::aws:policy/aws-service-role/SSEConnectServiceRolePolicy",
+    "arn:aws:iam::aws:policy/AWSCertificateManagerInventoryReadOnlyAccess",
+    "arn:aws:iam::aws:policy/AWSCertificateManagerInventoryFullAccess",
+    "arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientReadWriteAccess",
+    "arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientFullAccess",
+    "arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientReadWriteAccess",
+    "arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientReadOnlyAccess",
+    "arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientFullAccess",
+    "arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientReadOnlyAccess",
+    "arn:aws:iam::aws:policy/IAMCredentialBrokerFullAccess"
 ]
