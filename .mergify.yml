@@ -3,11 +3,11 @@ queue_rules:
     queue_conditions:
       - "#approved-reviews-by>=1"
       - -label~=(do-not-merge)
-      - status-success=build
+      - check-success=build
     merge_conditions:
       - "#approved-reviews-by>=1"
       - -label~=(do-not-merge)
-      - status-success=build
+      - check-success=build
     commit_message_format:
       title: pr-title
       body: pr-body
