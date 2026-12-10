@@ -1642,5 +1642,9 @@
     "arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientReadOnlyAccess",
     "arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientFullAccess",
     "arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientReadOnlyAccess",
-    "arn:aws:iam::aws:policy/IAMCredentialBrokerFullAccess"
+    "arn:aws:iam::aws:policy/IAMCredentialBrokerFullAccess",
+    "arn:aws:iam::aws:policy/service-role/AWSGlueCatalogSyncServiceRole",
+    "arn:aws:iam::aws:policy/service-role/AWSPaymentsManagerServiceRolePolicy",
+    "arn:aws:iam::aws:policy/aws-service-role/AWSEC2OrganizationsServiceRolePolicy",
+    "arn:aws:iam::aws:policy/AWSElasticLoadBalancingProxyBasicRole"
 ]
