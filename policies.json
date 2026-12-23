@@ -1648,5 +1648,6 @@
     "arn:aws:iam::aws:policy/AWSElasticLoadBalancingProxyBasicRole",
     "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy",
     "arn:aws:iam::aws:policy/aws-service-role/GlacierUsageMetricsServiceRolePolicy",
-    "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+    "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy",
+    "arn:aws:iam::aws:policy/aws-service-role/AWSContinuumIntegrationsServiceRolePolicy"
 ]
